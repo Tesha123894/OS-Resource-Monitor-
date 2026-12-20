@@ -40,7 +40,7 @@ os-resource-monitor/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/os-resource-monitor.git
+git clone https://github.com/Tesha123894/OS-Resource-Monitor-.git
 cd os-resource-monitor
 ```
 
